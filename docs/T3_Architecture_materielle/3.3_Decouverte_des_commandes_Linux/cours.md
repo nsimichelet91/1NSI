@@ -41,7 +41,7 @@ Votre plan du jeu est en réalité une **arborescence de fichiers** Linux : les 
     2. Depuis la Clairière, quelle commande `cd` **relative** mène à la PlaceDuVillage ?
     3. Quel est le rôle des dossiers `/home`, `/var` et `/usr` dans le jeu ? Et dans un vrai système Linux ?
 
-{{ correction(True,
+{{ correction(False,
 """
 ??? success \"Correction\"
     **1.** `/var/PlaceDuVillage/Bibliothèque`
@@ -67,7 +67,7 @@ Votre plan du jeu est en réalité une **arborescence de fichiers** Linux : les 
 
 ![image](data/item_trolls.png){: .center}
 
-{{ correction(True,
+{{ correction(False,
 """
 ## Corrigé du jeu
 

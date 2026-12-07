@@ -5,14 +5,19 @@
 ## *Progression*
 
 !!! note "*Thèmes en cours d'étude*"
-    - [Fonctions](./T1_Demarrer_en_Python/1.5_Fonctions/cours)
-    - [Bases](./T2_Representation_des_donnees/2.4_Bases/cours/)
+    - [Listes](./T2_Representation_des_donnees/2.1_Listes/cours/)
+    - [Listes](./T2_Representation_des_donnees/2.1_Listes/exercices/)
 	
 !!! note "*Anciens thèmes traités*"
 	- [Variables](./T1_Demarrer_en_Python/1.1_Variables/cours/)
     - [Boucle For](./T1_Demarrer_en_Python/1.2_Boucle_for/cours/)
     - [Boucle While](./T1_Demarrer_en_Python/1.3_Boucle_while/cours/)
 	- [Instruction conditionnelle If](./T1_Demarrer_en_Python/1.4_Instruction_conditionnelle_if/cours/)
+    - [Fonctions](./T1_Demarrer_en_Python/1.5_Fonctions/cours)
+    - [Bases](./T2_Representation_des_donnees/2.4_Bases/cours/)
+    - [Booléens](./T2_Representation_des_donnees/2.5_Booleens/cours/)
+
+
 
 {#
 !!! note "*Anciens thèmes traités*"
