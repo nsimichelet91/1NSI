@@ -5,8 +5,8 @@
 ## *Progression*
 
 !!! note "*Thèmes en cours d'étude*"
-    - [Listes](./T2_Representation_des_donnees/2.1_Listes/cours/)
-    - [Listes](./T2_Representation_des_donnees/2.1_Listes/exercices/)
+    - [Listes_cours](./T2_Representation_des_donnees/2.1_Listes/cours/)
+    - [Listes_exercices](./T2_Representation_des_donnees/2.1_Listes/exercices/)
 	
 !!! note "*Anciens thèmes traités*"
 	- [Variables](./T1_Demarrer_en_Python/1.1_Variables/cours/)
